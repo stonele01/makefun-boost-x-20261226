@@ -9,8 +9,8 @@ Competition: https://make.fun/bounty/boost-x-daily-20261225-2000
 This is an entry for the make.fun Boost X contest. The entry consists of four published posts on X:
 
 - https://x.com/Sjiwj27/status/2136661744919666826
-- https://x.com/Sjiwj27/status/2136661905246720385
-- https://x.com/Sjiwj27/status/2136662039221428733
+- https://x.com/Sjiwj27/status/2136676058015646132
+- https://x.com/Sjiwj27/status/2136676176068317458
 - https://x.com/Sjiwj27/status/2136662180531445893
 
 The post links are also listed in `POSTS.json`.
