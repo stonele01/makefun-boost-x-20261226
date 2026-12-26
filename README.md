@@ -1,5 +1,11 @@
 # Boost X Entry
 
+[![make.fun](https://make.fun/badge/boost-x-daily-20261225-2000.svg)](https://make.fun/bounty/boost-x-daily-20261225-2000)
+![rank](https://make.fun/badge/boost-x-daily-20261225-2000/stonele01/makefun-boost-x-20261226/rank.svg)
+![reward](https://make.fun/badge/boost-x-daily-20261225-2000/stonele01/makefun-boost-x-20261226/reward.svg)
+
+Competition: https://make.fun/bounty/boost-x-daily-20261225-2000
+
 This is an entry for the make.fun Boost X contest. The entry consists of four published posts on X:
 
 - https://x.com/Sjiwj27/status/2136661744919666826
