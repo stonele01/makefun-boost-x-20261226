@@ -1,8 +1,8 @@
-import { copyFileSync, mkdirSync } from "node:fs";
-import { join } from "node:path";
+import { copyFileSync, mkdirSync } from 'node:fs';
+import { join } from 'node:path';
 
-const botDir = process.env.MAKEFUN_BOT_DIR ?? ".";
-const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+const source = process.env.MAKEFUN_BOT_DIR || '.';
+const output = process.env.MAKEFUN_OUTPUT_DIR || '/output';
 
-mkdirSync(outputDir, { recursive: true });
-copyFileSync(join(botDir, "POSTS.json"), join(outputDir, "POSTS.json"));
+mkdirSync(output, { recursive: true });
+copyFileSync(join(source, 'POSTS.json'), join(output, 'POSTS.json'));
